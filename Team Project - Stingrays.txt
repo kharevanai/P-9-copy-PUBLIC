@@ -1,0 +1,555 @@
+🔍-
+100%
+🔍+
+⚊
+◧
+🌙
+🔍
+✕
+⚙️
+📋 Document Outline
+Introduction and Task DESCRIPTION
+Project Overview and Motivation
+Problem Statement
+Target Users and Context of Use
+Design Goals and Scope
+Team Roles and Responsibilities
+Needfinding
+Purpose of Needfinding
+Preliminary Research and Literature Insights (Financial Literacy Gap)
+User Research Objectives
+Participant Criteria (teens, teachers, parents)
+Ethical Considerations and IRB/Consent Framework
+The Needfinding Plan
+Methods (Surveys, Interviews, Observations)
+Instruments (Protocols, Consent Forms, Scripts)
+Data Capture Tools
+Active Needfinding: Semi-Structured User Interviews
+Procedure
+Sampling Approach
+Needfinding Results
+User Demographics
+Key Themes and Insights (motivation, gamification, trust, privacy)
+User Personas (e.g., “The Cautious Saver,” “The Gamified Learner”)
+User Journey Maps
+Implications for Design
+Heuristic Evaluation Report—Greenlight App
+Methodology
+Heuristic Evaluation Results
+Key Strengths and Areas for Improvement
+Design Implications for Capital U
+Conclusion—Greenlight App
+Brainstorming and Ideation
+Brainstorming Plan
+Brainstorming Results
+Group Techniques Used (Osborn)
+Generated Concepts Overview
+Selection Criteria and Final Concept Choice
+Initial Prototyping
+Transition from Brainstorming to Prototyping
+Low-Fidelity Prototype Development
+Interface Sketches and Key Screens
+Task Scenarios and User Flows
+Reflections on Design Trade-offs
+Evaluation Planning
+Evaluation Goals (usability, engagement, learning retention)
+Participants and Recruitment Plan
+Evaluation Method (heuristic evaluation, cognitive walkthrough, user testing)
+Data Collection Instruments (SUS, surveys, interviews)
+Ethical Safeguards
+Evaluation Results (Round 1)
+Overview of Findings
+Quantitative Results (SUS scores, task success rates)
+Qualitative Insights (comments, observed pain points)
+Limitations of Round 1 Evaluation
+Implications for Redesign
+Second Design Iteration
+Key Findings Driving Redesign
+Planned Refinements and Enhancements
+Technical Approach
+Prototyping Tools (TBD)
+Testing Plan (Usability + Learning-Outcome Focus)
+Expected Outcomes
+Final Design Concept (Prototype)
+Overview and Design Rationale
+Design Goals and Success Criteria
+Integrated Interface Description (with visuals)
+Key Interaction Flows (missions, wallet, AI coach, portfolio)
+Accessibility and Inclusivity Considerations
+Video Prototype
+Purpose and Narrative Approach
+Storyboard and Script
+Recording Method and Voiceover Plan
+Intended Demonstration Focus
+Final Evaluation Plan
+Purpose and Objectives
+Participants and Recruitment
+Procedure and Session Structure
+Quantitative Metrics (completion rates, SUS, task time)
+Qualitative Data (think-aloud, post-test interviews)
+Analysis Plan (mixed-methods integration)
+Final Evaluation Results
+Overview of Findings
+Quantitative Results
+Statistical Testing (as applicable)
+Qualitative Findings (themes and representative quotes)
+Limitations and Reliability
+Integration, Outcomes, and Implications
+Synthesis of Findings
+Achievement of Design Goals
+Educational and Policy Implications
+Usability and Engagement Conclusions
+Future Work and Scalability
+Ethical Considerations
+Participant Consent and Data Privacy
+COPPA/FERPA Compliance for Minors
+Bias Mitigation in Design
+Conclusion
+References
+Appendices
+Appendix A: Needfinding Protocols
+Appendix A: Individual Brainstorming Results
+Capital U Mobile: “Your Pathway to Prosperity”
+
+Team Stingrays: Adam V. Boyher, Michael D. Falkow, and C. Scott Wood
+aboyher3@gatech.edu, mfalkow3@gatech.edu, scott.wood@gtri.gatech.edu
+
+Abstract--
+
+Introduction and Task DESCRIPTION
+Project Overview and Motivation
+Financial literacy among American teens remains critically low. Studies show that just over 25% of U.S. high school students receive any formal financial education before graduation, and those who do often lack opportunities to apply skills in real-world contexts (Goldfarb, 2025). While popular banking and allowance apps exist for children and teens, they focus on transactions, not learning. Most apps either gamify chores or serve as prepaid debit tools with limited frameworks for educational support. There is a significant gap between financial knowledge acquisition and behavioral practice, which is exactly where Capital U Mobile: Securing Your Pathway to Prosperity enters the picture. The project builds upon prior instructional design research in teen and young adult financial literacy and responds to a significant gap in accessible, engaging financial education. That course, which is currently in development, covers 11 core modules: Why Money Matters, Budgeting & Money Management, Banking & Financial Institutions, Saving & Goal-Setting, Credit & Borrowing, Taxes & Paychecks, Basics, Insurance & Risk Management, Consumer Skills, Smart Spending & Scams, Digital Finance & FinTech, Retirement & Estate Planning, and culminates with a capstone where students demonstrate their financial independence and ability to successfully integrate their knowledge into practical applications.
+
+Drawing on human-computer-interaction (HCI) principles of visibility, feedback, and experiential learning (Norman, 2013; Hollan et al., 2000), the Stingrays seek to design a system that transforms static lessons into authentic financial decision-making experiences. The Capital U Mobile prototype will demonstrate how thoughtfully designed interactivity, immediate feedback, and reflection opportunities can improve both usability and learning outcomes.
+
+Problem Statement
+Young people consistently report low confidence in managing money and navigating basic financial systems such as budgeting, credit, and saving. Traditional instruction often relies on text-based explanations, which fail to promote the situated cognition necessary for skill transfer (Nathan & Petrosino, 2003).
+
+Existing financial-literacy apps fall into two extremes: highly gamified products aimed at children, or transactional fintech platforms requiring real accounts and personal data. A content-analysis of 163 financial-literacy mobile apps found that nearly half of them incorporated gamification features, while over half of them included transactional elements such as budgeting plans financial transactions/orders, suggesting a pattern where apps tend either toward game-style learning (often for younger users) or real-account financial functionality for older users (Malik, 2023). Prior research specifically examining apps for children shows significant use of monitoring and gamification features in child-oriented finance apps (Nansen & Bliss, 2024). Few integrate learning by doing with safe, simulated practice. The design challenge, therefore, is to create an interface that enables users to explore authentic financial tasks, such as budgeting, saving, investing, and credit management, while maintaining trust, simplicity, and motivation.
+
+Target Users and Context of Use
+The primary users are teens aged 13 to 18 who are beginning to make independent financial choices, such as opening a checking or savings account, managing allowance income, or considering part-time employment. Secondary users include teachers, parents, and mentors supporting these learners.
+
+The app will be used both in classroom settings (as part of digital-literacy or economics curricula) and independently for self-paced learning. The design assumes intermittent, mobile-first use: short sessions of five to ten minutes, often between other activities. Contextual inquiry will guide design decisions to ensure accessibility, engagement, and trust, which are key factors for teen-centered learning environments (Norman, 2005).
+
+Design Goals and Scope
+Capital U Mobile adopts a hybrid design philosophy that merges learn-by-doing interaction with light gamification. Each module presents authentic financial tasks, such as creating a budget, comparing loan offers, managing risk, and delivering immediate feedback supported by progress indicators, badges, and reflection prompts.
+
+The scope of this project includes:
+
+Conducting user-research and heuristic evaluation to identify motivational and usability factors.
+Developing low- and high-fidelity prototypes demonstrating interactive “missions.”
+Evaluating usability and engagement through cognitive walkthroughs, user testing, and the System Usability Scale (Bangor et al., 2008).
+The project’s outcome will be a validated prototype illustrating how HCI principles of visibility, feedback loops, and mental-model alignment (Norman, 2013; Nielsen & Molich, 1990) enhance both user experience and learning transfer.
+
+Team Roles and Responsibilities
+The Stingrays team consists of three members who collaborate across design, research, and evaluation phases:
+
+Adam V. Boyher – User-research lead; oversees needfinding, survey design, participant recruitment, and data analysis.
+Michael D. Falkow – Project lead; responsible for instructional-design alignment, documentation, and design-system consistency.
+C. Scott Wood – Visual and interaction designer; leads interface architecture, prototyping, and heuristic-evaluation coordination.
+All members jointly contribute to ideation, testing, and report preparation, employing iterative refinement consistent with user-centered-design practices (Nielsen, 1993).
+
+Needfinding
+Purpose of Needfinding
+The purpose of the needfinding phase is to understand how teens develop (or fail to develop) financial confidence and literacy, and to identify opportunities for technology to support that growth. Needfinding allows the Stingrays to uncover implicit user motivations, frustrations, and mental models (Norman, 2013). In the tradition of human-centered design, this process goes beyond simply asking users what they want; it observes what they actually do, how they make decisions, and where friction or misunderstanding occurs (Hollan, Hutchins, & Kirsh, 2000).
+
+Preliminary Research and Literature Insights (Financial Literacy Gap)
+National research highlights a widespread deficit in financial literacy among U.S. teens. According to Next Gen Personal Finance (2023), only 22.7 percent of high-school students are guaranteed access to a dedicated personal-finance course before graduation. Even when courses exist, most rely on abstract or text-heavy instruction rather than authentic practice, producing low self-efficacy and retention.
+
+Prior studies in educational psychology show that applied, experiential learning, especially when supported by feedback and reflection, leads to stronger knowledge transfer (Nathan & Petrosino, 2003). From an HCI perspective, this supports Norman’s (2013) call for visible system feedback and Hollan et al.’s (2000) emphasis on distributed cognition, where external representations (e.g., dashboards, simulations, etc.) enhance reasoning. Together, these findings justify a learn-by-doing approach to teen financial education.
+
+User Research Objectives
+The Stingrays’ needfinding work seeks to answer three overarching questions:
+
+What obstacles and motivators influence teen engagement with financial-literacy tools?
+How do teachers and parents currently support or assess students’ money-management learning?
+What interface features would make a digital learning environment feel trustworthy, useful, and motivating to teen users?
+These objectives support the identification of functional and emotional design requirements for Capital U Mobile, which will later guide task scenarios, interface layouts, and evaluation measures.
+
+Participant Criteria (teens, teachers, parents)
+To capture multiple perspectives, participants will represent three stakeholder groups:
+
+Primary Stakeholders (teens, ages 13–18): Students in middle or high school who receive allowance or income, or who are beginning to make financial decisions (e.g., saving for a purchase).
+Secondary Stakeholders (Teachers): Educators who teach economics, business, or life-skills courses and can contextualize classroom integration.
+Tertiary Stakeholders (Parents or Mentors): Adults guiding teen financial behaviors at home.
+Diversity in gender, socioeconomic status, and digital experience will be prioritized to examine a broad range of needs and contexts.
+
+Ethical Considerations and IRB/Consent Framework
+Because Capital U Mobile involves minors, strict adherence to ethical standards is essential. Participants (and parents or guardians for minors) will receive informed-consent documents outlining the study’s purpose, voluntary nature, and data-handling practices. No personally identifiable (PII) information will be collected.
+
+All protocols follow the ethical guidance of the Association for Computing Machinery (ACM)[1] and align with institutional IRB principles at the Georgia Institute of Technology[2] regarding privacy and working with minors. Data will be anonymized and stored securely.
+
+The Needfinding Plan
+Methods (Surveys, Interviews, Observations)
+A mixed-methods approach will be used to triangulate insights:
+
+Online Surveys to gather broad quantitative data about financial behaviors, confidence, and technology use.[3]
+Semi-Structured Interviews with teens, teachers, and parents to elicit deeper stories about learning experiences and app preferences (see Appendix 17.1).
+Contextual Observations (where feasible) of classroom or at-home interactions with existing finance apps or simulations to reveal usability barriers and environmental factors.
+Instruments (Protocols, Consent Forms, Scripts)
+Standardized interview protocols will guide sessions to ensure consistency while allowing open-ended exploration. A sample parent consent form and teen assent form will be prepared. Interview scripts will include questions about financial habits, app preferences, and perceptions of trust and reward mechanisms.
+
+Data Capture Tools
+Interviews will be recorded (with consent) and transcribed for qualitative coding. Survey data will be collected via Google Forms and exported for analysis in Excel. Observation notes will be organized in a digital or physical workspace, grouping related ideas together to reveal common themes that guide our design decisions.
+
+Active Needfinding: Semi-Structured User Interviews
+Procedure
+Each interview session will last approximately 20 to 25 minutes and will be conducted either in person or virtually using secure video-conference software. Prior to each session, participants and—when applicable—their parent or guardian will review and sign the Participant Information and Consent Form (see Appendix 17.1), which explains the study’s purpose, procedures, privacy protections, and voluntary nature. Consent will be obtained in writing before any recording, note-taking, or data collection begins to ensure participants understand their rights and agree to the use of their responses for research purposes.
+
+Sessions will begin with rapport-building and an explanation of the study’s purpose and confidentiality safeguards. Participants will first complete a short series of quantitative survey items covering demographics, perceived financial preparedness, and current financial behaviors (Sections A–C of the survey) (see Appendix 17.1). These questions employ multiple-choice and Likert-scale formats (1 = Strongly Disagree to 5 = Strongly Agree) to generate categorical and ordinal data suitable for later statistical analysis.
+
+Following the survey, participants will respond to qualitative, open-ended prompts (Sections D–G) exploring their prior financial education, use of technology and apps, attitudes toward gamified learning, and overall design preferences for a financial-literacy app. Interviewers will encourage elaboration through neutral probes and follow-up questions to capture richer narratives about motivation, trust, and learning behaviors. With consent, responses will be recorded and supplemented by brief field notes. All qualitative data will later be transcribed and analyzed using affinity-diagramming techniques to identify recurring patterns and design requirements.
+
+Sampling Approach
+A convenience sample of 8–10 participants will be initially recruited: six teens, two teachers, and two parents/mentors, balanced for gender and socioeconomic diversity. Data saturation will guide whether additional interviews are needed. Recruitment will leverage local high-school contacts and community youth programs, following institutional guidelines for working with minors.
+
+Needfinding Results
+User Demographics
+Key Themes and Insights (motivation, gamification, trust, privacy)
+User Personas (e.g., “The Cautious Saver,” “The Gamified Learner”)
+User Journey Maps
+Implications for Design
+Heuristic Evaluation Report—Greenlight App
+Heuristic evaluation is a structured usability-inspection method in which expert evaluators review an interface against established principles to identify potential usability issues (Nielsen, 1994). Our team applied Joyner’s (2025) 15 Design Principles, a synthesis of Nielsen’s heuristics and Norman’s cognitive design principles, to assess the Greenlight App’s financial-literacy usability strengths and weaknesses as a platform for teens and extract design implications relevant to the Capital U prototype.
+
+Methodology
+Two evaluators independently reviewed Greenlight (version 6.4, iOS and Android) over multiple sessions between November 6–10, 2025. The evaluation was conducted using mobile devices representative of the app’s target demographic (teens aged 13–18). Each evaluator identified usability issues aligned with Joyner’s design principles, documenting observations, potential impacts, and recommendations. Each issue was assigned a severity rating using Nielsen’s (1994) five-point scale: 0 = No issue, 1 = Cosmetic, 2 = Minor, 3 = Major, 4 = Critical.
+
+Heuristic Evaluation Results
+Design Principle
+
+Severity (0–4)
+
+Observation
+
+Recommendation
+
+Discoverability
+
+1
+
+Key financial tools are easy to locate, but secondary features like educational videos are buried in submenus.
+
+Surface educational content via a dedicated ‘Learn’ tab or contextual prompts.
+
+Simplicity
+
+2
+
+Interface uses excessive iconography without text labels, which may confuse new users.
+
+Add optional text labels or tooltips for clarity.
+
+Feedback
+
+1
+
+The app provides immediate confirmation when goals are updated, reinforcing good user feedback loops.
+
+Maintain and extend positive feedback patterns to learning tasks.
+
+Equity/Accessibility
+
+3
+
+Video-heavy lessons lack closed captions or transcripts, limiting accessibility for hearing-impaired users.
+
+Incorporate captions and transcript text per WCAG 2.2 accessibility standards.
+
+Social Engagement
+
+2
+
+Limited collaborative features; financial learning feels isolated.
+
+Introduce lightweight social challenges or family leaderboards with privacy safeguards.
+
+Documentation & Help
+
+3
+
+No clear in-app guidance for setting up first-time financial goals; users may rely on trial and error.
+
+Add short onboarding tutorials or contextual tooltips for first-time users.
+
+Key Strengths and Areas for Improvement
+According to Sacra.com, Greenlight serves over 6.5 million parents and children, and it has about 75 partnerships with financial institutions such as Chase Bank and U.S. Bank (Sacra, 2025). Key strengths include:
+
+The app’s visual feedback (animations, confirmations) reinforces Norman’s principles of visibility and affordance.
+Gamified saving goals effectively promote user motivation without overwhelming users with complexity.
+The use of color and visual hierarchy supports discoverability and intuitive navigation.
+Areas for Improvement include:
+
+Simplify icon-heavy navigation and provide text alternatives for better onboarding.
+Improve accessibility through captions, transcripts, and high-contrast mode options.
+Incorporate social or family collaboration features to enhance motivation and relatedness.
+Provide contextual help and beginner-friendly tutorials to reduce cognitive load for first-time users.
+Design Implications for Capital U
+The findings from this heuristic evaluation directly inform Capital U’s design philosophy of applied learning and motivational gamification. Key takeaways include the importance of balancing simplicity with discoverability, integrating accessibility from the start, and designing features that encourage reflective learning through guided interaction. Future prototypes will incorporate onboarding aids, transparent feedback mechanisms, and accessible content to foster inclusive participation.
+
+Conclusion—Greenlight App
+Overall, the Greenlight App demonstrates strong discoverability and feedback loops but lacks equity, documentation, and social affordances. Future educational finance apps should incorporate multi-modal content delivery, explicit text alternatives, and lightweight social features that promote peer motivation while preserving privacy. Applying these insights to Capital U will help build a learning experience that is intuitive, equitable, and empowering for diverse users.
+
+Brainstorming and Ideation
+Brainstorming Plan
+The goal of the brainstorming phase was to generate a broad range of creative yet feasible interaction concepts that could motivate pre-teens and teens to learn core financial skills through experiential, gamified, and socially connected activities. The team aimed to balance educational integrity with the kind of engagement mechanics that sustain attention in entertainment apps. Specific objectives included:
+
+Identifying activities that make abstract financial principles tangible.
+Exploring playful metaphors (e.g., games, quests, and simulations) that could map onto real-world behaviors.
+Designing for scalability across user maturity levels (e.g., from early teens to young adults).
+Team Stingray’s brainstorming plan began with individual brainstorming sessions performed by each of the three geographically distributed team members followed by a virtual Zoom meeting group brainstorming session. Leveraging the CS6750 course’s design of alternatives phase brainstorming best practices, each of the individual brainstorming sessions would involve posting the design concept/goal in a visible location and then spending at least 30 minutes to generate approximately 20 different ideas each. Having separate individual sessions first would mitigate issues and biases like anchoring bias and groupthink (i.e., conformity) as well as social loafing, production blocking, and performance leveling. However, the bigger benefit is that the number of novel/creative ideas generated by separate individual brainstorming exceeds that of group sessions. Each team member could choose their own brainstorming medium (e.g., typed on a computer, vs. paper/pencil, etc.); however, team members were encouraged to have ideally three “idea categories/buckets” to help focus their creativity in different areas.
+
+The plan for the group brainstorming session, would be for a team member acting as the “facilitator” to begin by listing out a series of rules and strategies for the meeting. Rules included disallowing the criticizing of each other’s ideas, encouraging building on another’s ideas, and quickly stating the ideas one-by-one without explaining them. The facilitator would then begin by quickly going through his list of individual ideas, and then the remaining two members of the team would do the same for their respective ideas. One of the members (likely the facilitator) would jot down notes during the meeting, as the group discussed all of the ideas. The goal of these discussions would be to coalesce around the three strongest candidates for the low-fidelity prototypes.
+
+Brainstorming Results
+Team Stingrays executed the brainstorming plan almost exactly as described. The three team members generated three sets of individual brainstorming session results shown in Appendices 17.2.1, 17.2.2, and 17.2.3. So as not to influence anyone else’s ideas, the team members refrained from sharing these results or uploading them into the team’s Google Drive folder until the group brainstorming Zoom meeting was held at 2100 - 2230 EST on 15-November. Mr. Wood served as the group brainstorming facilitator by outlining the ground rules, including no criticizing, yes to building upon ideas, and reading out loud but not explaining each individual’s listed ideas. Each group member displayed their list of ideas for all to see and then read them out loud, ensuring that all team members participated in the group brainstorming session with no social loafing. Mr. Wood also took notes during this group brainstorming session (see Appendix 17.2.4).
+
+The group brainstorming session demonstrated that the team member’s individual brainstorming sessions had some common themes and some ideas that seemed to coalesce. Gamification and social media as a way of teaching financial lessons to preteens and teens appeared to be a common thread in the individual and group sessions epitomized by ideas such as having a type of Fantasy Football like game except for savings and investment portfolios with individual stocks, mutual funds, ETFs, bonds, CDs, etc., serving as the “players” on the teams. This would allow a social element as well where preteens/teens could track each week how their financial “teams” did relative to other teams.
+
+Another idea was for a financial trek/hike-type game modeled on a Lord of the Rings style quest except with financial wealth accumulation serving as the goal with challenges being unexpected expenses or downturns, as opposed to ogres and goblins. Related quest-model gamification themes included The Oregon Trail,[4] Dungeons & Dragons,[5] and The Game of Life[6] games with a financial/money focus.
+
+Finally, artificial intelligence agents in the form of conversant LLMs were a theme of all three individual’s brainstorming results including one member’s idea of an AI ChatBot named “Minty” that would underlie all of the financial education games, videos, podcasts, etc., both binding the disparate options together and providing the players/watchers with immediate Q/A or information when asked. These and the other brainstorming themes provided in the listed appendices coalesced during the group brainstorming session into the three low-fidelity textual prototypes provided in Section 6.2 below.
+
+Select at least three design alternatives to move forward to the prototyping stage, and briefly explain why you selected each from the list of alternatives. Conclude the section by providing brief textual prototypes (~1 paragraph each) of these three design alternatives. ← FROM THE TEAM PROJECT ASSIGNMENT.
+
+Group Techniques Used (Osborn)
+The team used Osborn’s (1953) classic brainstorming principles (e.g., “defer judgment,” “go for quantity,” and “combine and improve ideas”). The process was used to capture raw ideas in real time during a Zoom-based team meeting.
+
+Generated Concepts Overview
+More than fifty distinct ideas emerged, spanning mobile games, social challenges, and the use of AI-driven learning companions perhaps with celebrity voices. After clustering, three themes consistently surfaced:
+
+Play and Competition – making finance as engaging as sports.
+Narrative Decision-Making – learning through story-based consequences.
+Applied Skill Building – hands-on budgeting and saving tasks.
+These themes evolved into three prototypes:
+
+Fantasy Finance Football (simulation + competition)
+CoinQuest (interactive storytelling)
+SmartBudget Coach (real-world application)
+Selection Criteria and Final Concept Choice
+Selection was guided by five criteria derived from user-research insights:
+
+Educational Value – supports recognized financial-literacy competencies.
+Engagement Potential – sustained interest beyond initial play.
+Feasibility for Low-Fi Prototype – can be represented with minimal assets.
+Inclusivity and Accessibility – adaptable for different literacy and income levels.
+Scalability within Capital U Ecosystem – each concept could function alone or as part of a unified learning journey.
+Rather than eliminating ideas, the team decided to prototype all three to demonstrate complementary interaction styles and validate which most effectively supports learning outcomes.
+
+Initial Prototyping
+Transition from Brainstorming to Prototyping
+The transition phase converted rough sketches into structured task flows using paper mock-ups. {probably need to discuss how we determine screen states and measurable user tasks along with how they align with our overarching design principles of clarity, motivation, and inclusivity}
+
+Low-Fidelity Prototype Development
+Low-fidelity prototypes were created to emphasize interaction logic over visual polish. Wireframes were drafted in grayscale to foreground layout, hierarchy, and feedback cues.
+
+Fantasy Finance Football: merge fantasy sports mechanics with financial goal tracking; shows team drafting, score tracking, and leaderboard views.
+CoinQuest: “choose-your-own-adventure” storytelling to money decisions; illustrates narrative decision nodes, outcomes, and progress map.
+SmartBudget Coach: simplify real-world budgeting tools into daily missions; depicts goal-creation, progress tracking, and coaching feedback.
+Each prototype simulates one complete learning micro-journey, allowing usability evaluation within 5–7 minutes.
+
+Interface Sketches and Key Screens
+Each design includes three core screens plus contextual micro-interactions:
+
+Entry/Home Screen – introduces purpose and current status.
+Action Screen – where the key learning task occurs (e.g., draft, choice, goal entry).
+Feedback Screen – visualizes outcome and reinforcement.
+Sketches will later be refined into clickable prototypes for heuristic testing and rapid feedback.
+
+Task Scenarios and User Flows
+Representative user tasks were scripted to test navigation, comprehension, and motivation:
+
+Fantasy Finance Football: Draft your financial lineup and view team performance after a simulated “week.”
+CoinQuest: Make a spending decision in response to a story prompt and observe its consequences.
+SmartBudget Coach: Set a weekly saving goal, record progress, and receive a motivational tip.
+Each flow includes clear entry, decision, and feedback points, supporting observation of the Gulf of Execution/Evaluation during usability tests.
+
+Reflections on Design Trade-offs
+Design trade-offs centered on balancing fun vs. fidelity and simplicity vs. depth. A purely gamified approach risks trivializing learning, while overly realistic simulations can discourage sustained use. To mitigate this, the team opted for progressive complexity, starting with playful exploration and advancing toward applied skill-building. {might want to discuss accessibility requirements and any other trade-offs}
+
+Evaluation Planning
+Evaluation Goals (usability, engagement, learning retention)
+Participants and Recruitment Plan
+Evaluation Method (heuristic evaluation, cognitive walkthrough, user testing)
+Data Collection Instruments (SUS, surveys, interviews)
+Ethical Safeguards
+Evaluation Results (Round 1)
+Overview of Findings
+Quantitative Results (SUS scores, task success rates)
+Qualitative Insights (comments, observed pain points)
+Limitations of Round 1 Evaluation
+Implications for Redesign
+Second Design Iteration
+Key Findings Driving Redesign
+Planned Refinements and Enhancements
+Technical Approach
+Prototyping Tools (TBD)
+Testing Plan (Usability + Learning-Outcome Focus)
+Expected Outcomes
+Final Design Concept (Prototype)
+Overview and Design Rationale
+Design Goals and Success Criteria
+Integrated Interface Description (with visuals)
+Key Interaction Flows (missions, wallet, AI coach, portfolio)
+Accessibility and Inclusivity Considerations
+Video Prototype
+Purpose and Narrative Approach
+Storyboard and Script
+Recording Method and Voiceover Plan
+Intended Demonstration Focus
+Final Evaluation Plan
+Purpose and Objectives
+Participants and Recruitment
+Procedure and Session Structure
+Quantitative Metrics (completion rates, SUS, task time)
+Qualitative Data (think-aloud, post-test interviews)
+Analysis Plan (mixed-methods integration)
+Final Evaluation Results
+Overview of Findings
+Quantitative Results
+Statistical Testing (as applicable)
+Qualitative Findings (themes and representative quotes)
+Limitations and Reliability
+Integration, Outcomes, and Implications
+Synthesis of Findings
+Achievement of Design Goals
+Educational and Policy Implications
+Usability and Engagement Conclusions
+Future Work and Scalability
+Ethical Considerations
+Participant Consent and Data Privacy
+COPPA/FERPA Compliance for Minors
+Bias Mitigation in Design
+Conclusion
+Summative reflection on the design process, learning outcomes, and contributions of each team member.
+Connection to HCI theory (distributed cognition, mental models, feedback cycles).
+References
+Bangor, A., Kortum, P. T., & Miller, J. T. (2008). An empirical evaluation of the system usability scale. International Journal of Human–Computer Interaction, 24(6), 574-594. https://doi.org/10.1080/10447310802205776
+Goldfarb, I. (2025, May 12). The missing curriculum: The case for financial literacy in high schools. The Science Survey. https://thesciencesurvey.com/editorial/2025/05/12/the-missing-curriculum-the-case-for-financial-literacy-in-high-schools/
+Hollan, J., Hutchins, E., & Kirsh, D. (2000). Distributed cognition: Toward a new foundation for human-computer interaction research. ACM Transactions on Computer-Human Interaction, 7(2), 174-196. https://dl.acm.org/doi/10.1145/353485.353487
+Interaction Design Foundation - IxDF. (2016, November 26). What is SCAMPER?. Interaction Design Foundation - IxDF. https://www.interaction-design.org/literature/topics/scamper
+Joyner, D. A. (2024). Lecture 2.6 Mental Models and Representations (formerly 2.5). CS6750: Human-Computer Interaction (FA25). Georgia Institute of Technology.
+Malik, A. (2023). Assessing the effectiveness of financial literacy mobile apps using the content analysis approach. International Journal of Interactive Mobile Technologies, 17(23), 68-84. https://doi.org/10.3991/ijim.v17i23.42213
+Nansen, B., & Bliss, L. (2024). The surveillance, gamification and datafication of children’s finance: A feature and tagline analysis of child finance apps. Young Consumers, 25(6), pp. 953-968. https://doi.org/10.1108/YC-01-2024-1954
+Nathan, M. J., & Petrosino, A. (2003). Expert blind spot among preservice teachers. American Educational Research Journal, 40(4), 905-928. http://www.jstor.org/stable/3699412
+Next Gen Personal Finance. (March 2023). State of Financial Education Report 2021–2022. https://www.ngpf.org/state-of-fin-ed-report-2021-2022
+Nielsen, J., & Molich, R. (1990, March 1). Heuristic evaluation of user interfaces. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 249-256. Association for Computing Machinery. https://doi.org/10.1145/97243.97281
+Nielsen, J. (1993). Usability engineering. Academic Press.
+Nielsen, J. (1994a, April 24). 10 usability heuristics for user interface design. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+Nielsen, J. (1994b, November 1). The theory behind heuristic evaluations. Nielsen Norman Group. https://www.nngroup.com/articles/theory-heuristic-evaluation/
+Nielsen Norman Group. (n.d.). Heuristic evaluation workbook. Nielsen Norman Group. https://media.nngroup.com/media/articles/attachments/Heuristic_Evaluation_Workbook_-_Nielsen_Norman_Group.pdf
+Moran, K. & Gordon, K. (2023, June 25). How to conduct a heuristic evaluation. Nielsen Norman Group. https://www.nngroup.com/articles/how-to-conduct-heuristic-evaluation/
+Nathan, M. J., & Petrosino, A. (2003). Expert blind spot among preservice teachers. American Educational Research Journal, 40(4), 905–928.
+Norman, D. A. (2005). Human-centered design considered harmful. Interactions, 12(4), 14–19. https://doi.org/10.1145/1070960.1070976
+Norman, D. (2013). Chapter 2: The Psychology of Everyday Actions. In The Design of Everyday Things: Revised and Expanded Edition. (pp. 37-73). Arizona: Basic Books.
+Osborn, A. F. (1953). Applied imagination: Principles and procedures of creative problem-solving. Charles Scribner’s Sons.
+Sacra. (2025). Greenlight: a banking app and debit card for kids. https://sacra.com/c/greenlight/
+World Wide Web Consortium (W3C). (2023). Web Content Accessibility Guidelines (WCAG) 2.2. https://www.w3.org/TR/WCAG22/
+Appendices
+Appendix A: Needfinding Protocols
+Participant Information and Consent Form
+Capital U Needfinding Survey Instrument
+Needfinding Survey Results
+Appendix A: Individual Brainstorming Results
+Individual Brainstorming Results: Team Member C. Scott Wood
+Individual Brainstorming Results: Team Member Adam V. Boyher
+Individual Brainstorming Results: Team Member Michael D. Falkow
+Notes from Group Brainstorming Session
+ZOOM MEETING: Saturday 11/15/2025 from 9 PM through 10:30 PM EST
+
+Attendees: All three Stingrays team members
+
+Scott's ideas...
+
+Scott broke his ideas it up into three brainstorming sections/categories.
+
+-As facilitator, read out all his/my Results at first, so really didn't get a lot of notes taken here.
+
+-Duolingo like Owl character who gets older/sicker/weaker unless you check in with the game or Financial Education apps. Kind-of a nudge to get people to keep using and learning from our apps.
+
+-Noted the Financial Fantasy Football idea with building "teams" of your financial portfolios/assets.
+
+Adam's ideas...
+
+Fantasy Football money style idea as well.
+
+Adam says using an AI / LLM to do celebrity faces and voices to explain the complicated money ideas (favorite YouTube star's voice).
+
+Connect TikTok to their bank account or something. -->
+
+Friendly competitive apps for the kids and their friends having the same starting income and then the kids have their own budget and then they face real world events occur and whose money grows more.
+
+Using AI apps to teach good savings practices and how to make money grow.
+
+Use AI to evaluate kids spending and help them not spend too much and manage their micro purchases and thing like that.
+
+Friendly open connected budgeting app where everyone can see what everyone is doing (kind-of like your friends and family are your "board of directors" to get peer feedback. --> ALL THREE OF US AGREED ON THIS. --> An interesting extension of this would be maybe people would be more willing to talk about money if it's fake money and you're not as private about it, BUT it's not your real money so not as personal.
+
+Hiking trek app, up Mount Guap (with Guap being a teenage slang term for money) as opposed to Mount Doom in the Lord of the Rings™ series.
+
+New Loans and how it affects your finances. An AI or similar interface that can look at the potential loan for a new car ($300/month) and show you how much it affects your finances and bank account.
+
+A choose your own adventure type game.
+
+A game that teaches compounding interest - a Pacman like character gobbling up little pellets (all the same size which is your paycheck), but then shows you compounding interest and the pellets are getting bigger and bigger.
+
+LLM's integrated or tied in to the app to help figure out your money stories of the past (and visceral reaction of money stuff), related or tied in to the survey, and then use this to learn about how best to teach the kids financial lessons and how they best learn.
+
+AI suggestions for "What stocks to purchase?"
+
+Had another idea about Kind-of related to "Second-Life" or "World of Warcraft," except instead of building your fake/computer life with an avatar, you're building your financial life (and with a Leader Board to see who's winning, etc.).
+
+Mike's brainstorming...
+
+Broke into three columns/theme's as well.
+
+Play and Competition gaming --> Money Missions Arena (friends competing in weekly money challenges) ; Stock Sprint was kind-of
+
+Credit Climb (kind-of like Mount Guap Trek Idea from Adam) to climb up the mountain of finance and increase your credit score.
+
+The Allowance Chronicles
+
+Future Me Simulator --> Interactive life story of you in the future with college, rent, car costs, etc.
+
+Entrepreneur Quest (kind-of like and adding to Scott's Shark Tank idea) --> To pitch ideas for side-gigs or things like that to see where it goes and to have "Your Board of Dirs" like on Shark Tank vote to approve or disapprove of your
+
+The Goal Garden (to water your goals and get sunlight) to grow with compound interest --> The PERT FORMULA: PERT = Principle * e ^ (Rate*Time)
+
+Something to snap pictures of receipts to save them and could also pull the info and the dollar value and which credit card info and use this to track your spending and show you charts on your spending.
+
+Minty as a conversational AI type tool within the money app that could fit all three prototypes/games and then give guidance and advise on the different ideas or things to try. Minty would be the glue that holds and connects between all three of the Apps (minty could also be used to help ascertain the user's actions and their skill level, or if they have special needs like if bad vision could give advise orally, or if there are kids with anxiety and stuff - the minty app could help support accessibility). - Minty could be both fresh/clean like a flavor and also green like money.
+
+Peer sharing and discussion app could
+
+Financial DNA idea??
+
+COMMONALITIES AND COMMON THEMES:
+
+***All three liked and built up the "Financial Fantasy Football" where you "draft your collection of stocks and ETFs" and then you trade them back and forth with your friends, and the stocks had ---> COULD HAVE STOCK TRADING CARDS LIKE YOU HAVE WITH FOOTBALL PLAYER CARDS, WITH THINGS LIKE DIVIDENDS, EPS, BLUE-CHIP, etc.
+
+***All three liked the "Choose your own adventure" idea too, except with a massive user follow-on.
+
+------------------------------------------------------
+
+COMMON THEMES COALESCING TOWARDS TEAM STINGRAY'S THREE (3) LOW-FIDELITY PROTOTYPE IDEAS:
+
+Fantasy Finance Football
+
+Coin Quest
+
+Social Shared
+
+***And then "Minty" (the AI ChatBot possibly with AI-generated teen-oriented famous people's voices) is a feature/underlay behind all three of the above.
+
+https://www.acm.org/code-of-ethics ↑
+
+https://oria.gatech.edu/irb ↑
+
+Current survey: http://peersurvey.cc.gatech.edu/platform/survey-respond.html?id=78e85e8f1d264c9a9de49e0a3e0ae13c ↑
+
+https://oregontrail.ws/games/the-oregon-trail/ ↑
+
+https://www.dndbeyond.com/ ↑
+
+https://en.wikipedia.org/wiki/The_Game_of_Life ↑
